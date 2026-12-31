@@ -3,6 +3,7 @@ A collection of functions for processing data from RBR CTDs.
 
 ### Requirements
 - Matlab
+- RSK Tools Package
 - Sea Water Package
 - Gibbs Sea Water Package (TEOS-10)
 
